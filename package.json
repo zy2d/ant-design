@@ -41,8 +41,11 @@
   "dependencies": {
     "@ant-design/icons": "~1.1.15",
     "@ant-design/icons-react": "~1.1.2",
+    "@types/minimatch": "^3.0.3",
+    "@types/node": "^10.17.60",
     "array-tree-filter": "^2.1.0",
     "babel-runtime": "6.x",
+    "cheerio": "^1.0.0-rc.12",
     "classnames": "~2.2.6",
     "create-react-class": "^15.6.3",
     "create-react-context": "0.2.2",
@@ -94,8 +97,8 @@
   "devDependencies": {
     "@ant-design/colors": "^2.0.0",
     "@types/classnames": "^2.2.6",
-    "@types/prop-types": "^15.5.6",
-    "@types/react": "~16.7.13",
+    "@types/prop-types": "^15.5.8",
+    "@types/react": "^16.7.13",
     "@types/react-dom": "^16.0.11",
     "@types/react-intl": "^2.3.14",
     "@types/react-slick": "^0.23.2",

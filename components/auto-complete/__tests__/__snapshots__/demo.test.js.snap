@@ -7,7 +7,7 @@ exports[`renders ./components/auto-complete/demo/basic.md correctly 1`] = `
 >
   <div
     aria-autocomplete="list"
-    aria-controls="test-uuid"
+    aria-controls=""
     aria-expanded="false"
     aria-haspopup="true"
     class="ant-select-selection
@@ -58,6 +58,7 @@ exports[`renders ./components/auto-complete/demo/basic.md correctly 1`] = `
           class=""
           data-icon="down"
           fill="currentColor"
+          focusable="false"
           height="1em"
           viewBox="64 64 896 896"
           width="1em"
@@ -83,7 +84,7 @@ exports[`renders ./components/auto-complete/demo/certain-category.md correctly 1
   >
     <div
       aria-autocomplete="list"
-      aria-controls="test-uuid"
+      aria-controls=""
       aria-expanded="false"
       aria-haspopup="true"
       class="ant-select-selection
@@ -126,6 +127,7 @@ exports[`renders ./components/auto-complete/demo/certain-category.md correctly 1
                       class=""
                       data-icon="search"
                       fill="currentColor"
+                      focusable="false"
                       height="1em"
                       viewBox="64 64 896 896"
                       width="1em"
@@ -159,6 +161,7 @@ exports[`renders ./components/auto-complete/demo/certain-category.md correctly 1
             class=""
             data-icon="down"
             fill="currentColor"
+            focusable="false"
             height="1em"
             viewBox="64 64 896 896"
             width="1em"
@@ -181,7 +184,7 @@ exports[`renders ./components/auto-complete/demo/custom.md correctly 1`] = `
 >
   <div
     aria-autocomplete="list"
-    aria-controls="test-uuid"
+    aria-controls=""
     aria-expanded="false"
     aria-haspopup="true"
     class="ant-select-selection
@@ -225,6 +228,7 @@ exports[`renders ./components/auto-complete/demo/custom.md correctly 1`] = `
           class=""
           data-icon="down"
           fill="currentColor"
+          focusable="false"
           height="1em"
           viewBox="64 64 896 896"
           width="1em"
@@ -246,7 +250,7 @@ exports[`renders ./components/auto-complete/demo/non-case-sensitive.md correctly
 >
   <div
     aria-autocomplete="list"
-    aria-controls="test-uuid"
+    aria-controls=""
     aria-expanded="false"
     aria-haspopup="true"
     class="ant-select-selection
@@ -297,6 +301,7 @@ exports[`renders ./components/auto-complete/demo/non-case-sensitive.md correctly
           class=""
           data-icon="down"
           fill="currentColor"
+          focusable="false"
           height="1em"
           viewBox="64 64 896 896"
           width="1em"
@@ -318,7 +323,7 @@ exports[`renders ./components/auto-complete/demo/options.md correctly 1`] = `
 >
   <div
     aria-autocomplete="list"
-    aria-controls="test-uuid"
+    aria-controls=""
     aria-expanded="false"
     aria-haspopup="true"
     class="ant-select-selection
@@ -369,6 +374,7 @@ exports[`renders ./components/auto-complete/demo/options.md correctly 1`] = `
           class=""
           data-icon="down"
           fill="currentColor"
+          focusable="false"
           height="1em"
           viewBox="64 64 896 896"
           width="1em"
@@ -394,7 +400,7 @@ exports[`renders ./components/auto-complete/demo/uncertain-category.md correctly
   >
     <div
       aria-autocomplete="list"
-      aria-controls="test-uuid"
+      aria-controls=""
       aria-expanded="false"
       aria-haspopup="true"
       class="ant-select-selection
@@ -441,6 +447,7 @@ exports[`renders ./components/auto-complete/demo/uncertain-category.md correctly
                         class=""
                         data-icon="search"
                         fill="currentColor"
+                        focusable="false"
                         height="1em"
                         viewBox="64 64 896 896"
                         width="1em"
@@ -475,6 +482,7 @@ exports[`renders ./components/auto-complete/demo/uncertain-category.md correctly
             class=""
             data-icon="down"
             fill="currentColor"
+            focusable="false"
             height="1em"
             viewBox="64 64 896 896"
             width="1em"

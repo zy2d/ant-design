@@ -33,6 +33,7 @@ exports[`Calendar Calendar should support locale 1`] = `
         </div>
         <span
           class="ant-select-arrow"
+          style="user-select: none;"
           unselectable="on"
         >
           <i
@@ -43,6 +44,7 @@ exports[`Calendar Calendar should support locale 1`] = `
               class=""
               data-icon="down"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -81,6 +83,7 @@ exports[`Calendar Calendar should support locale 1`] = `
         </div>
         <span
           class="ant-select-arrow"
+          style="user-select: none;"
           unselectable="on"
         >
           <i
@@ -91,6 +94,7 @@ exports[`Calendar Calendar should support locale 1`] = `
               class=""
               data-icon="down"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"

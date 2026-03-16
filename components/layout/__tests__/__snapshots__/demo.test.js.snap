@@ -154,6 +154,7 @@ exports[`renders ./components/layout/demo/custom-trigger.md correctly 1`] = `
               class=""
               data-icon="user"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -180,6 +181,7 @@ exports[`renders ./components/layout/demo/custom-trigger.md correctly 1`] = `
               class=""
               data-icon="video-camera"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -206,6 +208,7 @@ exports[`renders ./components/layout/demo/custom-trigger.md correctly 1`] = `
               class=""
               data-icon="upload"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -237,6 +240,7 @@ exports[`renders ./components/layout/demo/custom-trigger.md correctly 1`] = `
           class=""
           data-icon="menu-fold"
           fill="currentColor"
+          focusable="false"
           height="1em"
           viewBox="64 64 896 896"
           width="1em"
@@ -276,7 +280,7 @@ exports[`renders ./components/layout/demo/fixed.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -300,7 +304,7 @@ exports[`renders ./components/layout/demo/fixed.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -324,7 +328,7 @@ exports[`renders ./components/layout/demo/fixed.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -348,7 +352,7 @@ exports[`renders ./components/layout/demo/fixed.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;visibility:hidden;position:absolute"
+        style="visibility:hidden;position:absolute"
       >
         <div
           aria-expanded="false"
@@ -456,6 +460,7 @@ exports[`renders ./components/layout/demo/fixed-sider.md correctly 1`] = `
               class=""
               data-icon="user"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -484,6 +489,7 @@ exports[`renders ./components/layout/demo/fixed-sider.md correctly 1`] = `
               class=""
               data-icon="video-camera"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -512,6 +518,7 @@ exports[`renders ./components/layout/demo/fixed-sider.md correctly 1`] = `
               class=""
               data-icon="upload"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -540,6 +547,7 @@ exports[`renders ./components/layout/demo/fixed-sider.md correctly 1`] = `
               class=""
               data-icon="bar-chart"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -568,6 +576,7 @@ exports[`renders ./components/layout/demo/fixed-sider.md correctly 1`] = `
               class=""
               data-icon="cloud"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -596,6 +605,7 @@ exports[`renders ./components/layout/demo/fixed-sider.md correctly 1`] = `
               class=""
               data-icon="appstore"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -624,6 +634,7 @@ exports[`renders ./components/layout/demo/fixed-sider.md correctly 1`] = `
               class=""
               data-icon="team"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -652,6 +663,7 @@ exports[`renders ./components/layout/demo/fixed-sider.md correctly 1`] = `
               class=""
               data-icon="shop"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -823,6 +835,7 @@ exports[`renders ./components/layout/demo/responsive.md correctly 1`] = `
               class=""
               data-icon="user"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -851,6 +864,7 @@ exports[`renders ./components/layout/demo/responsive.md correctly 1`] = `
               class=""
               data-icon="video-camera"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -879,6 +893,7 @@ exports[`renders ./components/layout/demo/responsive.md correctly 1`] = `
               class=""
               data-icon="upload"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -907,6 +922,7 @@ exports[`renders ./components/layout/demo/responsive.md correctly 1`] = `
               class=""
               data-icon="user"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -984,6 +1000,7 @@ exports[`renders ./components/layout/demo/side.md correctly 1`] = `
               class=""
               data-icon="pie-chart"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -1010,6 +1027,7 @@ exports[`renders ./components/layout/demo/side.md correctly 1`] = `
               class=""
               data-icon="desktop"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -1042,6 +1060,7 @@ exports[`renders ./components/layout/demo/side.md correctly 1`] = `
                   class=""
                   data-icon="user"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -1080,6 +1099,7 @@ exports[`renders ./components/layout/demo/side.md correctly 1`] = `
                   class=""
                   data-icon="team"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -1112,6 +1132,7 @@ exports[`renders ./components/layout/demo/side.md correctly 1`] = `
               class=""
               data-icon="file"
               fill="currentColor"
+              focusable="false"
               height="1em"
               viewBox="64 64 896 896"
               width="1em"
@@ -1139,6 +1160,7 @@ exports[`renders ./components/layout/demo/side.md correctly 1`] = `
           class=""
           data-icon="left"
           fill="currentColor"
+          focusable="false"
           height="1em"
           viewBox="64 64 896 896"
           width="1em"
@@ -1224,7 +1246,7 @@ exports[`renders ./components/layout/demo/top.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -1248,7 +1270,7 @@ exports[`renders ./components/layout/demo/top.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -1272,7 +1294,7 @@ exports[`renders ./components/layout/demo/top.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -1296,7 +1318,7 @@ exports[`renders ./components/layout/demo/top.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;visibility:hidden;position:absolute"
+        style="visibility:hidden;position:absolute"
       >
         <div
           aria-expanded="false"
@@ -1391,7 +1413,7 @@ exports[`renders ./components/layout/demo/top-side.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -1415,7 +1437,7 @@ exports[`renders ./components/layout/demo/top-side.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -1439,7 +1461,7 @@ exports[`renders ./components/layout/demo/top-side.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -1463,7 +1485,7 @@ exports[`renders ./components/layout/demo/top-side.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;visibility:hidden;position:absolute"
+        style="visibility:hidden;position:absolute"
       >
         <div
           aria-expanded="false"
@@ -1561,6 +1583,7 @@ exports[`renders ./components/layout/demo/top-side.md correctly 1`] = `
                       class=""
                       data-icon="user"
                       fill="currentColor"
+                      focusable="false"
                       height="1em"
                       viewBox="64 64 896 896"
                       width="1em"
@@ -1630,6 +1653,7 @@ exports[`renders ./components/layout/demo/top-side.md correctly 1`] = `
                       class=""
                       data-icon="laptop"
                       fill="currentColor"
+                      focusable="false"
                       height="1em"
                       viewBox="64 64 896 896"
                       width="1em"
@@ -1666,6 +1690,7 @@ exports[`renders ./components/layout/demo/top-side.md correctly 1`] = `
                       class=""
                       data-icon="notification"
                       fill="currentColor"
+                      focusable="false"
                       height="1em"
                       viewBox="64 64 896 896"
                       width="1em"
@@ -1721,7 +1746,7 @@ exports[`renders ./components/layout/demo/top-side-2.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -1745,7 +1770,7 @@ exports[`renders ./components/layout/demo/top-side-2.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -1769,7 +1794,7 @@ exports[`renders ./components/layout/demo/top-side-2.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;display:none"
+        style="display:none"
       >
         <div
           aria-expanded="false"
@@ -1793,7 +1818,7 @@ exports[`renders ./components/layout/demo/top-side-2.md correctly 1`] = `
       <li
         class="ant-menu-submenu ant-menu-submenu-horizontal ant-menu-overflowed-submenu"
         role="menuitem"
-        style="line-height:64px;visibility:hidden;position:absolute"
+        style="visibility:hidden;position:absolute"
       >
         <div
           aria-expanded="false"
@@ -1845,6 +1870,7 @@ exports[`renders ./components/layout/demo/top-side-2.md correctly 1`] = `
                     class=""
                     data-icon="user"
                     fill="currentColor"
+                    focusable="false"
                     height="1em"
                     viewBox="64 64 896 896"
                     width="1em"
@@ -1914,6 +1940,7 @@ exports[`renders ./components/layout/demo/top-side-2.md correctly 1`] = `
                     class=""
                     data-icon="laptop"
                     fill="currentColor"
+                    focusable="false"
                     height="1em"
                     viewBox="64 64 896 896"
                     width="1em"
@@ -1950,6 +1977,7 @@ exports[`renders ./components/layout/demo/top-side-2.md correctly 1`] = `
                     class=""
                     data-icon="notification"
                     fill="currentColor"
+                    focusable="false"
                     height="1em"
                     viewBox="64 64 896 896"
                     width="1em"

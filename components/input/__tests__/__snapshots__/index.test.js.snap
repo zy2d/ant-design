@@ -74,6 +74,7 @@ exports[`Input.Search should support suffix 1`] = `
                 className=""
                 data-icon="search"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 key="svg-search"
                 viewBox="64 64 896 896"

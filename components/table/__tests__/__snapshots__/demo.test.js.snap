@@ -54,6 +54,7 @@ exports[`renders ./components/table/demo/ajax.md correctly 1`] = `
                             class=""
                             data-icon="caret-up"
                             fill="currentColor"
+                            focusable="false"
                             height="1em"
                             viewBox="0 0 1024 1024"
                             width="1em"
@@ -71,6 +72,7 @@ exports[`renders ./components/table/demo/ajax.md correctly 1`] = `
                             class=""
                             data-icon="caret-down"
                             fill="currentColor"
+                            focusable="false"
                             height="1em"
                             viewBox="0 0 1024 1024"
                             width="1em"
@@ -98,6 +100,7 @@ exports[`renders ./components/table/demo/ajax.md correctly 1`] = `
                         class=""
                         data-icon="filter"
                         fill="currentColor"
+                        focusable="false"
                         height="1em"
                         viewBox="64 64 896 896"
                         width="1em"
@@ -416,6 +419,7 @@ exports[`renders ./components/table/demo/basic.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -452,6 +456,7 @@ exports[`renders ./components/table/demo/basic.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -645,6 +650,7 @@ exports[`renders ./components/table/demo/bordered.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -681,6 +687,7 @@ exports[`renders ./components/table/demo/bordered.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -957,6 +964,7 @@ exports[`renders ./components/table/demo/colspan-rowspan.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -993,6 +1001,7 @@ exports[`renders ./components/table/demo/colspan-rowspan.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -1060,6 +1069,7 @@ exports[`renders ./components/table/demo/custom-filter-panel.md correctly 1`] = 
                         class=""
                         data-icon="search"
                         fill="currentColor"
+                        focusable="false"
                         height="1em"
                         viewBox="64 64 896 896"
                         width="1em"
@@ -1085,6 +1095,7 @@ exports[`renders ./components/table/demo/custom-filter-panel.md correctly 1`] = 
                         class=""
                         data-icon="search"
                         fill="currentColor"
+                        focusable="false"
                         height="1em"
                         viewBox="64 64 896 896"
                         width="1em"
@@ -1110,6 +1121,7 @@ exports[`renders ./components/table/demo/custom-filter-panel.md correctly 1`] = 
                         class=""
                         data-icon="search"
                         fill="currentColor"
+                        focusable="false"
                         height="1em"
                         viewBox="64 64 896 896"
                         width="1em"
@@ -1318,6 +1330,7 @@ exports[`renders ./components/table/demo/custom-filter-panel.md correctly 1`] = 
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -1354,6 +1367,7 @@ exports[`renders ./components/table/demo/custom-filter-panel.md correctly 1`] = 
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -1427,7 +1441,86 @@ exports[`renders ./components/table/demo/drag-sorting.md correctly 1`] = `
               </thead>
               <tbody
                 class="ant-table-tbody"
-              />
+              >
+                <tr
+                  class="ant-table-row ant-table-row-level-0"
+                  data-row-key="1"
+                  index="0"
+                  style="cursor:move"
+                >
+                  <td
+                    class=""
+                  >
+                    <span
+                      class="ant-table-row-indent indent-level-0"
+                      style="padding-left:0px"
+                    />
+                    John Brown
+                  </td>
+                  <td
+                    class=""
+                  >
+                    32
+                  </td>
+                  <td
+                    class=""
+                  >
+                    New York No. 1 Lake Park
+                  </td>
+                </tr>
+                <tr
+                  class="ant-table-row ant-table-row-level-0"
+                  data-row-key="2"
+                  index="1"
+                  style="cursor:move"
+                >
+                  <td
+                    class=""
+                  >
+                    <span
+                      class="ant-table-row-indent indent-level-0"
+                      style="padding-left:0px"
+                    />
+                    Jim Green
+                  </td>
+                  <td
+                    class=""
+                  >
+                    42
+                  </td>
+                  <td
+                    class=""
+                  >
+                    London No. 1 Lake Park
+                  </td>
+                </tr>
+                <tr
+                  class="ant-table-row ant-table-row-level-0"
+                  data-row-key="3"
+                  index="2"
+                  style="cursor:move"
+                >
+                  <td
+                    class=""
+                  >
+                    <span
+                      class="ant-table-row-indent indent-level-0"
+                      style="padding-left:0px"
+                    />
+                    Joe Black
+                  </td>
+                  <td
+                    class=""
+                  >
+                    32
+                  </td>
+                  <td
+                    class=""
+                  >
+                    Sidney No. 1 Lake Park
+                  </td>
+                </tr>
+              </tbody>
             </table>
           </div>
         </div>
@@ -1452,6 +1545,7 @@ exports[`renders ./components/table/demo/drag-sorting.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -1488,6 +1582,7 @@ exports[`renders ./components/table/demo/drag-sorting.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -2227,6 +2322,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -2324,6 +2420,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -2421,6 +2518,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -2518,6 +2616,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -2615,6 +2714,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -2712,6 +2812,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -2809,6 +2910,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -2906,6 +3008,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -3003,6 +3106,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -3100,6 +3204,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -3143,6 +3248,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                   class=""
                   data-icon="left"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -3179,6 +3285,7 @@ exports[`renders ./components/table/demo/dynamic-settings.md correctly 1`] = `
                   class=""
                   data-icon="right"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -3375,6 +3482,7 @@ exports[`renders ./components/table/demo/edit-cell.md correctly 1`] = `
                   class=""
                   data-icon="left"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -3411,6 +3519,7 @@ exports[`renders ./components/table/demo/edit-cell.md correctly 1`] = `
                   class=""
                   data-icon="right"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -3855,6 +3964,7 @@ exports[`renders ./components/table/demo/edit-row.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -3930,6 +4040,7 @@ exports[`renders ./components/table/demo/edit-row.md correctly 1`] = `
                   class=""
                   data-icon="double-right"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -3973,6 +4084,7 @@ exports[`renders ./components/table/demo/edit-row.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -4196,6 +4308,7 @@ exports[`renders ./components/table/demo/expand.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -4232,6 +4345,7 @@ exports[`renders ./components/table/demo/expand.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -4457,6 +4571,7 @@ exports[`renders ./components/table/demo/expand-children.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -4493,6 +4608,7 @@ exports[`renders ./components/table/demo/expand-children.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -4958,6 +5074,7 @@ exports[`renders ./components/table/demo/fixed-columns.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -4994,6 +5111,7 @@ exports[`renders ./components/table/demo/fixed-columns.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -6354,6 +6472,7 @@ exports[`renders ./components/table/demo/fixed-columns-header.md correctly 1`] =
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -6429,6 +6548,7 @@ exports[`renders ./components/table/demo/fixed-columns-header.md correctly 1`] =
                   class=""
                   data-icon="double-right"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -6472,6 +6592,7 @@ exports[`renders ./components/table/demo/fixed-columns-header.md correctly 1`] =
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -7797,6 +7918,7 @@ exports[`renders ./components/table/demo/fixed-header.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -7843,6 +7965,7 @@ exports[`renders ./components/table/demo/fixed-header.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -7928,6 +8051,7 @@ exports[`renders ./components/table/demo/grouping-columns.md correctly 1`] = `
                           class=""
                           data-icon="filter"
                           fill="currentColor"
+                          focusable="false"
                           height="1em"
                           viewBox="64 64 896 896"
                           width="1em"
@@ -7984,6 +8108,7 @@ exports[`renders ./components/table/demo/grouping-columns.md correctly 1`] = `
                               class=""
                               data-icon="caret-up"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="0 0 1024 1024"
                               width="1em"
@@ -8001,6 +8126,7 @@ exports[`renders ./components/table/demo/grouping-columns.md correctly 1`] = `
                               class=""
                               data-icon="caret-down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="0 0 1024 1024"
                               width="1em"
@@ -8636,6 +8762,7 @@ exports[`renders ./components/table/demo/grouping-columns.md correctly 1`] = `
                           class=""
                           data-icon="filter"
                           fill="currentColor"
+                          focusable="false"
                           height="1em"
                           viewBox="64 64 896 896"
                           width="1em"
@@ -8990,6 +9117,7 @@ exports[`renders ./components/table/demo/grouping-columns.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -9065,6 +9193,7 @@ exports[`renders ./components/table/demo/grouping-columns.md correctly 1`] = `
                   class=""
                   data-icon="double-right"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -9108,6 +9237,7 @@ exports[`renders ./components/table/demo/grouping-columns.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -9175,6 +9305,7 @@ exports[`renders ./components/table/demo/head.md correctly 1`] = `
                             class=""
                             data-icon="caret-up"
                             fill="currentColor"
+                            focusable="false"
                             height="1em"
                             viewBox="0 0 1024 1024"
                             width="1em"
@@ -9192,6 +9323,7 @@ exports[`renders ./components/table/demo/head.md correctly 1`] = `
                             class=""
                             data-icon="caret-down"
                             fill="currentColor"
+                            focusable="false"
                             height="1em"
                             viewBox="0 0 1024 1024"
                             width="1em"
@@ -9212,6 +9344,7 @@ exports[`renders ./components/table/demo/head.md correctly 1`] = `
                         class=""
                         data-icon="filter"
                         fill="currentColor"
+                        focusable="false"
                         height="1em"
                         viewBox="64 64 896 896"
                         width="1em"
@@ -9241,6 +9374,7 @@ exports[`renders ./components/table/demo/head.md correctly 1`] = `
                             class=""
                             data-icon="caret-up"
                             fill="currentColor"
+                            focusable="false"
                             height="1em"
                             viewBox="0 0 1024 1024"
                             width="1em"
@@ -9258,6 +9392,7 @@ exports[`renders ./components/table/demo/head.md correctly 1`] = `
                             class=""
                             data-icon="caret-down"
                             fill="currentColor"
+                            focusable="false"
                             height="1em"
                             viewBox="0 0 1024 1024"
                             width="1em"
@@ -9289,6 +9424,7 @@ exports[`renders ./components/table/demo/head.md correctly 1`] = `
                             class=""
                             data-icon="caret-up"
                             fill="currentColor"
+                            focusable="false"
                             height="1em"
                             viewBox="0 0 1024 1024"
                             width="1em"
@@ -9306,6 +9442,7 @@ exports[`renders ./components/table/demo/head.md correctly 1`] = `
                             class=""
                             data-icon="caret-down"
                             fill="currentColor"
+                            focusable="false"
                             height="1em"
                             viewBox="0 0 1024 1024"
                             width="1em"
@@ -9326,6 +9463,7 @@ exports[`renders ./components/table/demo/head.md correctly 1`] = `
                         class=""
                         data-icon="filter"
                         fill="currentColor"
+                        focusable="false"
                         height="1em"
                         viewBox="64 64 896 896"
                         width="1em"
@@ -9462,6 +9600,7 @@ exports[`renders ./components/table/demo/head.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -9498,6 +9637,7 @@ exports[`renders ./components/table/demo/head.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -9822,6 +9962,7 @@ exports[`renders ./components/table/demo/jsx.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -9858,6 +9999,7 @@ exports[`renders ./components/table/demo/jsx.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -10150,6 +10292,7 @@ exports[`renders ./components/table/demo/nested-table.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -10186,6 +10329,7 @@ exports[`renders ./components/table/demo/nested-table.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -10282,6 +10426,7 @@ exports[`renders ./components/table/demo/reset-filter.md correctly 1`] = `
                               class=""
                               data-icon="caret-up"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="0 0 1024 1024"
                               width="1em"
@@ -10299,6 +10444,7 @@ exports[`renders ./components/table/demo/reset-filter.md correctly 1`] = `
                               class=""
                               data-icon="caret-down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="0 0 1024 1024"
                               width="1em"
@@ -10319,6 +10465,7 @@ exports[`renders ./components/table/demo/reset-filter.md correctly 1`] = `
                           class=""
                           data-icon="filter"
                           fill="currentColor"
+                          focusable="false"
                           height="1em"
                           viewBox="64 64 896 896"
                           width="1em"
@@ -10348,6 +10495,7 @@ exports[`renders ./components/table/demo/reset-filter.md correctly 1`] = `
                               class=""
                               data-icon="caret-up"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="0 0 1024 1024"
                               width="1em"
@@ -10365,6 +10513,7 @@ exports[`renders ./components/table/demo/reset-filter.md correctly 1`] = `
                               class=""
                               data-icon="caret-down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="0 0 1024 1024"
                               width="1em"
@@ -10396,6 +10545,7 @@ exports[`renders ./components/table/demo/reset-filter.md correctly 1`] = `
                               class=""
                               data-icon="caret-up"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="0 0 1024 1024"
                               width="1em"
@@ -10413,6 +10563,7 @@ exports[`renders ./components/table/demo/reset-filter.md correctly 1`] = `
                               class=""
                               data-icon="caret-down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="0 0 1024 1024"
                               width="1em"
@@ -10433,6 +10584,7 @@ exports[`renders ./components/table/demo/reset-filter.md correctly 1`] = `
                           class=""
                           data-icon="filter"
                           fill="currentColor"
+                          focusable="false"
                           height="1em"
                           viewBox="64 64 896 896"
                           width="1em"
@@ -10569,6 +10721,7 @@ exports[`renders ./components/table/demo/reset-filter.md correctly 1`] = `
                   class=""
                   data-icon="left"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -10605,6 +10758,7 @@ exports[`renders ./components/table/demo/reset-filter.md correctly 1`] = `
                   class=""
                   data-icon="right"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -10671,8 +10825,7 @@ exports[`renders ./components/table/demo/resizable-column.md correctly 1`] = `
                       Date
                     </div>
                     <span
-                      class="react-resizable-handle"
-                      style="touch-action:none"
+                      class="react-resizable-handle react-resizable-handle-se"
                     />
                   </th>
                   <th
@@ -10682,8 +10835,7 @@ exports[`renders ./components/table/demo/resizable-column.md correctly 1`] = `
                       Amount
                     </div>
                     <span
-                      class="react-resizable-handle"
-                      style="touch-action:none"
+                      class="react-resizable-handle react-resizable-handle-se"
                     />
                   </th>
                   <th
@@ -10693,8 +10845,7 @@ exports[`renders ./components/table/demo/resizable-column.md correctly 1`] = `
                       Type
                     </div>
                     <span
-                      class="react-resizable-handle"
-                      style="touch-action:none"
+                      class="react-resizable-handle react-resizable-handle-se"
                     />
                   </th>
                   <th
@@ -10704,8 +10855,7 @@ exports[`renders ./components/table/demo/resizable-column.md correctly 1`] = `
                       Note
                     </div>
                     <span
-                      class="react-resizable-handle"
-                      style="touch-action:none"
+                      class="react-resizable-handle react-resizable-handle-se"
                     />
                   </th>
                   <th
@@ -10859,6 +11009,7 @@ exports[`renders ./components/table/demo/resizable-column.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -10895,6 +11046,7 @@ exports[`renders ./components/table/demo/resizable-column.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -11221,6 +11373,7 @@ exports[`renders ./components/table/demo/row-selection.md correctly 1`] = `
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -11257,6 +11410,7 @@ exports[`renders ./components/table/demo/row-selection.md correctly 1`] = `
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -11849,6 +12003,7 @@ exports[`renders ./components/table/demo/row-selection-and-operation.md correctl
                   class=""
                   data-icon="left"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -11922,6 +12077,7 @@ exports[`renders ./components/table/demo/row-selection-and-operation.md correctl
                   class=""
                   data-icon="right"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -12005,6 +12161,7 @@ exports[`renders ./components/table/demo/row-selection-custom.md correctly 1`] =
                               class=""
                               data-icon="down"
                               fill="currentColor"
+                              focusable="false"
                               height="1em"
                               viewBox="64 64 896 896"
                               width="1em"
@@ -12519,6 +12676,7 @@ exports[`renders ./components/table/demo/row-selection-custom.md correctly 1`] =
                 class=""
                 data-icon="left"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -12592,6 +12750,7 @@ exports[`renders ./components/table/demo/row-selection-custom.md correctly 1`] =
                 class=""
                 data-icon="right"
                 fill="currentColor"
+                focusable="false"
                 height="1em"
                 viewBox="64 64 896 896"
                 width="1em"
@@ -12767,6 +12926,7 @@ exports[`renders ./components/table/demo/size.md correctly 1`] = `
                   class=""
                   data-icon="left"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -12803,6 +12963,7 @@ exports[`renders ./components/table/demo/size.md correctly 1`] = `
                   class=""
                   data-icon="right"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -12974,6 +13135,7 @@ exports[`renders ./components/table/demo/size.md correctly 1`] = `
                   class=""
                   data-icon="left"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
@@ -13010,6 +13172,7 @@ exports[`renders ./components/table/demo/size.md correctly 1`] = `
                   class=""
                   data-icon="right"
                   fill="currentColor"
+                  focusable="false"
                   height="1em"
                   viewBox="64 64 896 896"
                   width="1em"
